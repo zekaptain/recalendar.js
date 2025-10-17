@@ -4,17 +4,17 @@ import PropTypes from 'prop-types';
 import React from 'react';
 import { withTranslation } from 'react-i18next';
 
-import { getWeekNumber } from '~/lib/date';
+import { getWeekNumber } from '../../lib/date';
 import {
 	DATE_FORMAT as SPECIAL_DATES_DATE_FORMAT,
 	findByDate,
 	HOLIDAY_DAY_TYPE,
-} from '~/lib/special-dates-utils';
-import Header from '~/pdf/components/header';
-import MiniCalendar, { HIGHLIGHT_WEEK } from '~/pdf/components/mini-calendar';
-import PdfConfig from '~/pdf/config';
-import { weekOverviewLink, dayPageLink } from '~/pdf/lib/links';
-import { content, pageStyle } from '~/pdf/styles';
+} from '../../lib/special-dates-utils';
+import Header from '../../pdf/components/header';
+import MiniCalendar, { HIGHLIGHT_WEEK } from '../../pdf/components/mini-calendar';
+import PdfConfig from '../../pdf/config';
+import { weekOverviewLink, dayPageLink } from '../../pdf/lib/links';
+import { content, pageStyle } from '../../pdf/styles';
 
 class WeekOverviewPage extends React.Component {
 	styles = StyleSheet.create(

@@ -1,5 +1,5 @@
 function generateFontDefinition( font ) {
-	const fontPath = `/fonts/${font}/${font}`;
+	const fontPath = `../../../public/fonts/${font}/${font}`;
 	return {
 		[ font ]: {
 			family: font,

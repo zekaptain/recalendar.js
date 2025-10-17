@@ -4,21 +4,21 @@ import PropTypes from 'prop-types';
 import React from 'react';
 import { withTranslation } from 'react-i18next';
 
-import { getWeekdays, getWeekendDays, getWeekNumber } from '~/lib/date';
+import { getWeekdays, getWeekendDays, getWeekNumber } from '../../lib/date';
 import {
 	findByDate,
 	isHoliday,
 	isEvent,
 	DATE_FORMAT as SPECIAL_DATES_DATE_FORMAT,
-} from '~/lib/special-dates-utils';
-import PdfConfig from '~/pdf/config';
+} from '../../lib/special-dates-utils';
+import PdfConfig from '../../pdf/config';
 import {
 	dayPageLink,
 	monthOverviewLink,
 	weekOverviewLink,
 	weekRetrospectiveLink,
 	yearOverviewLink,
-} from '~/pdf/lib/links';
+} from '../../pdf/lib/links';
 
 export const HIGHLIGHT_WEEK = 'HIGHLIGHT_WEEK';
 export const HIGHLIGHT_DAY = 'HIGHLIGHT_DAY';
